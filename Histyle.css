@@ -1,10 +1,10 @@
 h1{
-    color: aquamarine;
+    color: rgb(0, 1, 70);
 }
 
 
 .text_red{
-    color: rgb(42, 70, 228);
+    color: rgb(119, 34, 255);
 }
 
 
@@ -13,5 +13,5 @@ h1{
     padding: 20px;
     border: 5px solid navy ;
     margin: 15px ;
-    background-color: chartreuse;
+    background-color: rgb(144, 76, 255);
 }
